@@ -1,0 +1,1 @@
+The database viewer, [DatabaseViewer](https://github.com/alecthegeek/pomodairo/blob/master/src/DatabaseViewer.mxml) can be run to see the full contents of the Pomodairo SQLite database. You need to check out the source to run this app.
